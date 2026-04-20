@@ -1,0 +1,26 @@
+.card {
+  background-color: #ffffff;
+  color: #0F172A;
+  padding: 17px;
+  margin-bottom: 24px;
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+  gap: 8px;
+}
+
+.card--error {
+  background-color: rgba(220, 38, 38, 0.1);
+  color: red;
+  border-color: var(--color-semantic-error);
+}
+
+.card__title {
+  font-size: 18px;
+  margin: 0 0 12px 0;
+}
+
+.card__footer {
+  padding: 32px;
+  background: transparent;
+}
